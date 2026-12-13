@@ -9,7 +9,7 @@ My work draws on probability, statistics, linear algebra and simulation. I focus
 | Project | Focus | Selected evidence |
 |---|---|---|
 | [Monte Carlo Portfolio Risk and Backtesting](https://github.com/harshilkgp/monte-carlo-portfolio-research) | Lagged portfolio accounting, Gaussian/bootstrap scenarios, VaR calibration | 2020–2025 saved evaluation; 15 research checks; fixed-allocation Sharpe 0.720 after 5 bps per traded notional |
-| [High-Performance Limit Order Book Engine](https://github.com/harshilkgp/Limit_Order_Book_Engine) | C++20 matching, bit-scan price discovery, direct cancellation, SPSC queue | Historical local throughput of 4.38M submissions/s; workload and latency tails documented |
+| [High-Performance Limit Order Book Engine](https://github.com/harshilkgp/Limit_Order_Book_Engine) | C++20 matching, bit-scan price discovery, direct cancellation, SPSC queue | Historical local throughput of 4.38M submissions/s; |
 
 ## Competitions
 
