@@ -1,6 +1,6 @@
 # Harshil Jain
 
-IIT Kharagpur student interested in time-series modelling, machine learning, quantitative research and performance-oriented C++.
+I am an IIT Kharagpur student interested in time-series modelling, machine learning, quantitative research and performance-oriented C++.
 
 My work draws on probability, statistics, linear algebra and simulation. I focus on explicit assumptions, chronological evaluation and results that can be checked against code and experiment records.
 
