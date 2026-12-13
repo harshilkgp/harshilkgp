@@ -17,7 +17,7 @@ My work draws on probability, statistics, linear algebra and simulation. I focus
 |---|---|---|
 | [Wunder Fund Alpha Connectome](https://github.com/harshilkgp/wunderfund-alpha-connectome) | Causal streaming time-series prediction; candidate source archive and audit records | Final public weighted Pearson: **0.65574** |
 | [QuantStorm — Divided Oracle](https://github.com/harshilkgp/quantstorm-market-making-bot) | One-day hidden-information market-making game; probability-based pricing and auction bidding | **Rank 81 / 400+ participants**; exact ranked strategy file unconfirmed |
-| [Messy Mashup](https://github.com/harshilkgp/messy-mashup-music-classification) | Audio classification, AST fine-tuning and crop averaging | Reported public macro F1: **0.9037** |
+| [Messy Mashup](https://github.com/harshilkgp/Messy_Mashup_Music_Genre_Classification) | Audio classification, AST fine-tuning and crop averaging | Reported public macro F1: **0.9037** |
 
 Competition results are participant-reported unless an organizer record is linked. Repository READMEs distinguish public scores, local validation and newly run checks. Market data, competition datasets, trained weights and employer source code are not distributed here.
 
